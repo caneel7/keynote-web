@@ -1,5 +1,10 @@
 # Keynote web
 
+## Documentation
+
+📚 **Canonical docs live in Notion** — the [Keynote documentation hub](https://functional-cabinet-f26.notion.site/Keynote-440d18ffbb4181ccaf52ceeca45d19de) covers product & vision, domain/data model, access control, API reference, billing, frontend architecture, UI/UX & wireframes, decisions (ADRs), build status, and dev setup.
+
+> ℹ️ The quick-start below may lag the hub while the repo migrates to a Turborepo + Bun monorepo.
 
 ## Tech Stack
 
