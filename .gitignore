@@ -12,6 +12,12 @@ dist
 dist-ssr
 *.local
 
+# monorepo / tooling
+.turbo
+storybook-static
+*.tsbuildinfo
+**/storybook.lock
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
